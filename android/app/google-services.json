@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566374390972",
+    "project_id": "teteh-laundry",
+    "storage_bucket": "teteh-laundry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566374390972:android:c49d891fca9466bee4c4b9",
+        "android_client_info": {
+          "package_name": "com.example.loundry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8XaL4AeZs_M1K9ia94u3C-YqZaAsgDZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
